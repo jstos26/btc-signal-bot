@@ -1,0 +1,12 @@
+{
+  "name": "btc-signal-bot",
+  "version": "2.0.0",
+  "description": "BTC Signal Bot — Binance + Telegram 24/7",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
